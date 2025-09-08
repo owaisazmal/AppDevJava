@@ -81,6 +81,7 @@ dependencies {
     implementation(libs.material)
     implementation(libs.activity)
     implementation(libs.constraintlayout)
+    implementation("androidx.cardview:cardview:1.0.0")
 
     // --- Testing ---
     testImplementation(libs.junit)
