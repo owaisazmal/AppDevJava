@@ -72,7 +72,7 @@ android {
     }
 
     // BuildConfig is on by default in modern AGP, but you can force it on if needed:
-    // buildFeatures { buildConfig = true }
+    buildFeatures { buildConfig = true }
 }
 
 dependencies {
